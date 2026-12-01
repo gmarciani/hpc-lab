@@ -1,7 +1,7 @@
 # The admin image holds Cinc Client, its configuration and the entrypoint; the
 # entrypoint converges the admin cookbook (packages, kubectl, helm, sshd, lab
 # scripts, SSH key) at container start, then runs sshd.
-FROM registry.access.redhat.com/ubi9/ubi:9.8
+FROM registry.access.redhat.com/ubi9/ubi:9.9
 # Cinc Client release: https://downloads.cinc.sh/files/stable/cinc/
 ARG CINC_VERSION=19.3.14
 # Lab folder inside the container, the same value as the cookbooks' `home` attribute.
